@@ -89,7 +89,10 @@ a:hover {
 }
 
 .brand {
-  display: inline-flex;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
   text-decoration: none;
   color: inherit;
 }
@@ -101,6 +104,15 @@ a:hover {
 .brand__logo {
   width: min(200px, 42vw);
   height: auto;
+}
+
+.brand__tagline {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  text-align: center;
 }
 
 .nav__list {
